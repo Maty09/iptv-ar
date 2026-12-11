@@ -531,6 +531,8 @@ http://190.128.214.97:64333/play/a02r/index.m3u8
 http://200.115.120.1:8000/play/ca091/index.m3u8
 #EXTINF:-1 tvg-id="PlimPlim.ar@SD" tvg-logo="https://i.imgur.com/MYc8srh.png" group-title="Respaldos",Plim Plim (3)
 http://38.250.174.39:8199/play/a03l/index.m3u8
+#EXTINF:-1 tvg-id="Primired.ar@HD" group-title="Respaldos",Primired [Not 24/7] (2)
+https://cdn.kift.live/webtv/Primired/index.m3u8
 #EXTINF:0 group-title="Respaldos",Space HD (2)
 #EXTVLCOPT:network-caching=1000
 http://181.78.79.131:8000/play/a0q2

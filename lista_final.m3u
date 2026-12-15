@@ -412,6 +412,8 @@ https://cdnbarinas.tvzamora.com/space/index.m3u8
 #EXTINF:-1 tvg-id="CNMNoticias.ar@HD",CNM Noticias
 #EXTVLCOPT:http-referrer=https://www.centraldenoticiasmadariaga.com
 https://vivo.solumedia.com:19360/moreno953/moreno953.m3u8
+#EXTINF:-1 tvg-id="Space.ar@Brazil",Space Brazil
+https://streaming.sattvgo.com.br/SPACE_HD/playlist.m3u8
 #EXTINF:-1 tvg-id="CinemaxLatinAmerica.us@HD" tvg-logo="https://i.imgur.com/cZWoJWD.png",Cinemax Latin America HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
 http://38.65.175.84:8000/play/a093/index.m3u8

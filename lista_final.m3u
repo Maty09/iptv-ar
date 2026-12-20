@@ -310,7 +310,7 @@ https://live20.bozztv.com/akamaissh101/ssh101/somosentrerios/playlist.m3u8
 http://138.121.15.230:9002/SONY/index.m3u8
 #EXTINF:-1 tvg-id="T5Satelital.ar@SD" tvg-logo="https://i.imgur.com/ZcD0rUP.png",T5 Satelital
 https://stream.t5satelital.blog/hls/t5satelitalweb.m3u8
-#EXTINF:-1 tvg-id="TelePosadas.ar@HD",Tele Posadas HD [Not 24/7]
+#EXTINF:-1 tvg-id="TelePosadas.ar@SD",Tele Posadas HD [Not 24/7]
 https://lbgo.bozztv.com/giatv/giatv-teleposadastv/teleposadastv/playlist.m3u8
 #EXTINF:-1 tvg-id="TelePosadas.ar@SD",Tele Posadas SD [Not 24/7]
 https://iptv.ixfo.com.ar:30443/live/TelePosadasTv/playlist.m3u8
@@ -408,6 +408,8 @@ http://200.50.155.180:8010/play/a0h12/index.m3u8
 http://200.50.155.180:8010/play/a0h0l/index.m3u8
 #EXTINF:-1 tvg-id="Space.ar@Panregional",Space
 https://streaming.onnethn.com/SPACE_HD/playlist.m3u8
+#EXTINF:-1 tvg-id="C5N.ar@SD",C5N
+http://200.50.155.180:8010/play/a0h22/index.m3u8
 #EXTINF:-1 tvg-id="CinemaxLatinAmerica.us@HD" tvg-logo="https://i.imgur.com/cZWoJWD.png",Cinemax Latin America HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
 http://38.65.175.84:8000/play/a093/index.m3u8
